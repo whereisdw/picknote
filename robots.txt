@@ -2,6 +2,10 @@ User-agent: *
 Allow: /
 
 User-agent: Yeti
+Allow: /picknote/salim/article/2026-12-09-navien-eqm565-vs-700/
+Allow: /picknote/salim/article/2026-12-08-food-waste-cuckoo-vs-minix/
+Allow: /picknote/salim/article/2026-12-07-heated-humidifier-bill/
+Allow: /picknote/salim/article/2026-12-06-cuckoo-twinpressure-6-vs-10/
 Allow: /picknote/salim/article/2026-11-23-navien-carbon-vs-water-queen/
 Allow: /picknote/salim/article/2026-11-23-heater-seh-f3000-vs-pph3k/
 Disallow: /picknote/*/article/
