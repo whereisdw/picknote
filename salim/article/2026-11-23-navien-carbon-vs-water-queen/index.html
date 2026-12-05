@@ -387,7 +387,8 @@ border-radius:3px;background:var(--mute)}
 .has-viz .dc-gv{font-size:18px}
 .dc-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 0;margin:8px 0 0;font-size:12px;
 line-height:1.5;color:var(--mute);text-align:center}
-.dc-meta>*{min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dc-meta>*{min-width:0;max-width:100%;white-space:normal;overflow-wrap:break-word}
+.more-label{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:break-word}
 .dc-meta>*+*::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;
 background:currentColor;opacity:.6;vertical-align:middle;margin:0 8px}
 .dc-meta a{color:var(--sub);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
