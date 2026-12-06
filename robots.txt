@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 
 User-agent: Yeti
+Allow: /picknote/salim/article/2026-12-06-cuckoo-twinpressure-6-vs-10/
 Allow: /picknote/salim/article/2026-11-23-navien-carbon-vs-water-queen/
 Allow: /picknote/salim/article/2026-11-23-heater-seh-f3000-vs-pph3k/
 Disallow: /picknote/*/article/
